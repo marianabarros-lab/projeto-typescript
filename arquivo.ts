@@ -51,6 +51,6 @@ adicionarLivro({ id: 3, titulo: "A Mulher na Janela", autor: "A. J. Finn", ano: 
 adicionarLivro({ id: 4, titulo: "A Mansão da Família Hoppe", autor: "Simone Buchholz", ano: 2020, disponivel: true });
 
 listarLivros();
-emprestarLivro(2);
+emprestarLivro(4);
 listarLivros();
 
